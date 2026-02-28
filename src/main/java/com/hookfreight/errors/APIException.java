@@ -2,7 +2,7 @@ package com.hookfreight.errors;
 
 import com.fasterxml.jackson.databind.JsonNode;
 
-public class APIException extends HookFreightException {
+public class APIException extends HookfreightException {
   private final int status;
   private final JsonNode body;
 

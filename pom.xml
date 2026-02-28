@@ -7,8 +7,8 @@
   <artifactId>hookfreight</artifactId>
   <version>0.1.0</version>
   <name>hookfreight</name>
-  <description>Official Java SDK for HookFreight</description>
-  <url>https://github.com/HookFreight/hookfreight-java</url>
+  <description>Official Java SDK for Hookfreight</description>
+  <url>https://github.com/Hookfreight/hookfreight-java</url>
 
   <licenses>
     <license>
@@ -19,15 +19,15 @@
 
   <developers>
     <developer>
-      <name>HookFreight</name>
+      <name>Hookfreight</name>
       <email>support@hookfreight.com</email>
     </developer>
   </developers>
 
   <scm>
-    <connection>scm:git:https://github.com/HookFreight/hookfreight-java.git</connection>
-    <developerConnection>scm:git:ssh://git@github.com/HookFreight/hookfreight-java.git</developerConnection>
-    <url>https://github.com/HookFreight/hookfreight-java</url>
+    <connection>scm:git:https://github.com/Hookfreight/hookfreight-java.git</connection>
+    <developerConnection>scm:git:ssh://git@github.com/Hookfreight/hookfreight-java.git</developerConnection>
+    <url>https://github.com/Hookfreight/hookfreight-java</url>
   </scm>
 
   <properties>

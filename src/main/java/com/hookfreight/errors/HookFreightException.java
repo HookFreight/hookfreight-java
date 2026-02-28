@@ -1,11 +1,11 @@
 package com.hookfreight.errors;
 
-public class HookFreightException extends RuntimeException {
-  public HookFreightException(String message) {
+public class HookfreightException extends RuntimeException {
+  public HookfreightException(String message) {
     super(message);
   }
 
-  public HookFreightException(String message, Throwable cause) {
+  public HookfreightException(String message, Throwable cause) {
     super(message, cause);
   }
 }

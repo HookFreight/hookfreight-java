@@ -3,7 +3,7 @@ package com.hookfreight.internal;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.node.TextNode;
-import com.hookfreight.HookFreightConfig;
+import com.hookfreight.HookfreightConfig;
 import com.hookfreight.errors.APIException;
 import com.hookfreight.errors.AuthenticationException;
 import com.hookfreight.errors.ConnectionException;
@@ -30,7 +30,7 @@ public final class HFHttpClient {
   private final String apiKey;
   private final Duration timeout;
 
-  public HFHttpClient(HookFreightConfig config) {
+  public HFHttpClient(HookfreightConfig config) {
     this.baseUrl = trimTrailingSlash(config.getBaseUrl());
     this.apiKey = config.getApiKey();
     this.timeout = config.getTimeout();

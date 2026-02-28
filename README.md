@@ -1,6 +1,6 @@
 # hookfreight-java
 
-Official Java SDK for [HookFreight](https://hookfreight.com).
+Official Java SDK for [Hookfreight](https://hookfreight.com).
 
 ## Installation
 
@@ -17,11 +17,11 @@ Maven:
 ## Quick Start
 
 ```java
-import com.hookfreight.HookFreight;
-import com.hookfreight.HookFreightConfig;
+import com.hookfreight.Hookfreight;
+import com.hookfreight.HookfreightConfig;
 import java.util.Map;
 
-HookFreight hf = new HookFreight(new HookFreightConfig().setApiKey("hf_sk_..."));
+Hookfreight hf = new Hookfreight(new HookfreightConfig().setApiKey("hf_sk_..."));
 
 var deliveries = hf.deliveries.list(Map.of("limit", 10));
 System.out.println(deliveries);

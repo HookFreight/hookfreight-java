@@ -2,7 +2,7 @@ package com.hookfreight;
 
 import java.time.Duration;
 
-public final class HookFreightConfig {
+public final class HookfreightConfig {
   private String apiKey;
   private String baseUrl = "https://api.hookfreight.com/v1";
   private Duration timeout = Duration.ofSeconds(30);
@@ -11,7 +11,7 @@ public final class HookFreightConfig {
     return apiKey;
   }
 
-  public HookFreightConfig setApiKey(String apiKey) {
+  public HookfreightConfig setApiKey(String apiKey) {
     this.apiKey = apiKey;
     return this;
   }
@@ -20,7 +20,7 @@ public final class HookFreightConfig {
     return baseUrl;
   }
 
-  public HookFreightConfig setBaseUrl(String baseUrl) {
+  public HookfreightConfig setBaseUrl(String baseUrl) {
     if (baseUrl != null && !baseUrl.isBlank()) {
       this.baseUrl = baseUrl;
     }
@@ -31,7 +31,7 @@ public final class HookFreightConfig {
     return timeout;
   }
 
-  public HookFreightConfig setTimeout(Duration timeout) {
+  public HookfreightConfig setTimeout(Duration timeout) {
     if (timeout != null && !timeout.isNegative() && !timeout.isZero()) {
       this.timeout = timeout;
     }

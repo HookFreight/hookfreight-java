@@ -6,17 +6,17 @@ import com.hookfreight.services.DeliveriesService;
 import com.hookfreight.services.EndpointsService;
 import com.hookfreight.services.EventsService;
 
-public final class HookFreight {
+public final class Hookfreight {
   public final AppsService apps;
   public final EndpointsService endpoints;
   public final EventsService events;
   public final DeliveriesService deliveries;
 
-  public HookFreight() {
-    this(new HookFreightConfig());
+  public Hookfreight() {
+    this(new HookfreightConfig());
   }
 
-  public HookFreight(HookFreightConfig config) {
+  public Hookfreight(HookfreightConfig config) {
     HFHttpClient http = new HFHttpClient(config);
     this.apps = new AppsService(http);
     this.endpoints = new EndpointsService(http);
